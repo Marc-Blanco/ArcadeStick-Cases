@@ -25,3 +25,7 @@ Based on the existing project notes, the case also uses a **special screw/stop s
 ## Preview
 
 <img width="900" height="728" alt="image" src="https://github.com/user-attachments/assets/92a8989b-1456-46af-9f7f-17b43dbc0aef" />
+
+## BOM
+Nothing ig lol
+random pla from local store 😎
