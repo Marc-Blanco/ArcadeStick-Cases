@@ -25,6 +25,8 @@ Based on the existing project notes, the case also uses a **special screw/stop s
 ## Preview
 
 <img width="900" height="728" alt="image" src="https://github.com/user-attachments/assets/92a8989b-1456-46af-9f7f-17b43dbc0aef" />
+<img width="1043" height="733" alt="image" src="https://github.com/user-attachments/assets/87bfbc80-8696-4716-aa83-7fcbf3343f7e" />
+
 
 ## BOM
 | Part | Qty | Unit price | Link / source |
