@@ -27,5 +27,6 @@ Based on the existing project notes, the case also uses a **special screw/stop s
 <img width="900" height="728" alt="image" src="https://github.com/user-attachments/assets/92a8989b-1456-46af-9f7f-17b43dbc0aef" />
 
 ## BOM
-Nothing ig lol
-random pla from local store 😎
+| Part | Qty | Unit price | Link / source |
+| --- | --- | --- | --- |
+| SUNLU PLA  | 1KG | 11.81 | https://www.amazon.com/Printer-Filament-SUNLU-Dimensional-Accuracy/dp/B07XG3RM58?dib=eyJ2IjoiMSJ9.whTAUgGoUlzM7anRnCeMz2zdNjrOJM5PoqM172JwRDCDGINK9GYD9PLa6wnKbpqv66XSkxPoIXMipLb9QqxqtERyv0uCckL-RczWZAt9uZ6epQG9lRRmvk2duTzewnKksg3jKvc85T7Ljw-ux8NFGABn5X4gQkfk43NfKUJULLfOq8JrRXcQyiV4Req2qhEp3EJYSxb_Op9Mw-kQV5gKLfhfLVhSXka2up-sHHRT2jQ.gtmK-AF4JNBz2RHb2f5qINjgZ3CWSPcER5EUnjO1yEw&dib_tag=se&keywords=pla%2Bfilament&qid=1797803919&sr=8-3&th=1 |
