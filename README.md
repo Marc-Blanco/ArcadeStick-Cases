@@ -31,6 +31,6 @@ Based on the existing project notes, the case also uses a **special screw/stop s
 ## BOM
 | Part | Qty | Unit price | Link / source |
 | --- | --- | --- | --- |
-| SUNLU PLA  | 1KG | 11.81 | https://www.amazon.com/Printer-Filament-SUNLU-Dimensional-Accuracy/dp/B07XG3RM58?dib=eyJ2IjoiMSJ9.whTAUgGoUlzM7anRnCeMz2zdNjrOJM5PoqM172JwRDCDGINK9GYD9PLa6wnKbpqv66XSkxPoIXMipLb9QqxqtERyv0uCckL-RczWZAt9uZ6epQG9lRRmvk2duTzewnKksg3jKvc85T7Ljw-ux8NFGABn5X4gQkfk43NfKUJULLfOq8JrRXcQyiV4Req2qhEp3EJYSxb_Op9Mw-kQV5gKLfhfLVhSXka2up-sHHRT2jQ.gtmK-AF4JNBz2RHb2f5qINjgZ3CWSPcER5EUnjO1yEw&dib_tag=se&keywords=pla%2Bfilament&qid=1797803919&sr=8-3&th=1 |
+| SUNLU PLA  | 1KG (600g~) | 7.1 | https://www.amazon.com/Printer-Filament-SUNLU-Dimensional-Accuracy/dp/B07XG3RM58?dib=eyJ2IjoiMSJ9.whTAUgGoUlzM7anRnCeMz2zdNjrOJM5PoqM172JwRDCDGINK9GYD9PLa6wnKbpqv66XSkxPoIXMipLb9QqxqtERyv0uCckL-RczWZAt9uZ6epQG9lRRmvk2duTzewnKksg3jKvc85T7Ljw-ux8NFGABn5X4gQkfk43NfKUJULLfOq8JrRXcQyiV4Req2qhEp3EJYSxb_Op9Mw-kQV5gKLfhfLVhSXka2up-sHHRT2jQ.gtmK-AF4JNBz2RHb2f5qINjgZ3CWSPcER5EUnjO1yEw&dib_tag=se&keywords=pla%2Bfilament&qid=1797803919&sr=8-3&th=1 |
 | Sanwa obsf 30mm | 8 | 0 | https://focusattack.com/sanwa-obsf-30mm-pushbuttons-black/ |
 | Crown CWL-309-MJ-NEW-Helpme-KMS-ST30 Joystick | 1 | 0 | https://focusattack.com/crown-cwl-309-mj-new-helpme-kms-st30-joystick/ |
