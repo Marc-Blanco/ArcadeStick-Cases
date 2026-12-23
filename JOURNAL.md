@@ -6,7 +6,7 @@
 > [!NOTE]
 > This devlog is mirrored from [Half Life](https://halflife.hackclub.com) ([open the project](https://halflife.hackclub.com/projects/cmv5gat980ip701n05beu9ez6)). Editing it here will not change the platform's copy, and the next sync overwrites this file.
 
-> A mechanical keyboard case with a gasket mount
+> A mechanical keyboard case with a gasket mount this double mount would allow to store other things needed for repairing while allowing easy acess to the interior
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
